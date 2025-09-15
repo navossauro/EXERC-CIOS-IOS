@@ -1,1 +1,1 @@
-Exercícios da IOS (Instituto Da Oportunidade Social)
+Exercícios do IOS (Instituto Da Oportunidade Social)
